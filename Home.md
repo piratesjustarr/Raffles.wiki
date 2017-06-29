@@ -1,1 +1,9 @@
-Welcome to the Raffles wiki!
+# Raffles
+
+## Currently implemented
+
+* 
+
+## To-Do 
+
+* Implement forward strategy method
